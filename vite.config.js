@@ -9,5 +9,8 @@ export default defineConfig({
     
     tailwindcss(),
 
+   
+
   ],
+   base: '/To-Do_App/',
 })
